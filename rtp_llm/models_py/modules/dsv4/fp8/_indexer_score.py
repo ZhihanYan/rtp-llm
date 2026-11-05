@@ -168,6 +168,7 @@ def fp8_paged_indexer_score(
         block_table,
         schedule,
         max_ctx_len,
+        clean_logits=False,
     )
 
 
